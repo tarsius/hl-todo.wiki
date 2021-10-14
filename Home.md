@@ -4,7 +4,7 @@ FAQ and Common Issues
 Potential incompatiblity with things that don't use font-lock
 -------------------------------------------------------------
 
-`hl-todo-mode` used font-lock but it can also be enable in buffers
+`hl-todo-mode` uses font-lock but it can also be enabled in buffers
 whose major-mode does not use font-lock itself.  `text-mode` is such
 a mode and by default `global-hl-todo-mode` enables `hl-todo-mode`
 in buffers using that major-mode.
@@ -23,8 +23,8 @@ this has to be done on a case by case basis when users report issues.
 Also see [#55](https://github.com/tarsius/hl-todo/issues/55),
 and https://debbugs.gnu.org/cgi/bugreport.cgi?bug=42138.
 
-Apparent incompatiblity with `tex-mode` and AucTeX
---------------------------------------------------
+Apparent incompatibility with `tex-mode` and AucTeX
+---------------------------------------------------
 
 `tex-mode` and `Tex-latex-mode` may discard font-lock keywords that
 were added by third-party packages like `hl-todo`.  Our keywords
