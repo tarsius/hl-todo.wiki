@@ -56,8 +56,10 @@ To enable it, use this code in your configuration:
 ```
 
 ### Add multiple keyword types indicators.
-In case you want to have different types of indicators for each keyword
-you can use this little hack:
+In case you want to have a list of all hl-todo keywords
+of your project you can use [magit-todos](https://github.com/alphapapa/magit-todos)
+
+On the contrary, if you don't use git you can use this little hack:
 
 ```elisp
 ;; Example with `nerd-icons`
